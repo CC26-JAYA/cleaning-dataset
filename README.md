@@ -22,11 +22,9 @@ Model akhir menggunakan **XGBoost (binary classification)** dengan threshold 0.6
 capstone-diabetes/
 ├── Capstone_Project_DS.ipynb        # Notebook utama (EDA + Modeling)
 ├── requirements.txt                 # Dependensi Python
-├── .env.example                     # Template environment (jika diperlukan)
-├── .gitignore                       # File yang dikecualikan dari git
 ├── README.md                        # Dokumentasi proyek
 └── data/
-    └── diabetes_012_health_indicators_BRFSS2015.csv   # (tidak di-commit, unduh manual)
+    └── diabetes_012_health_indicators_BRFSS2015.csv   # (unduh manual dari Kaggle)
 ```
 
 ---
@@ -68,12 +66,6 @@ pip install -r requirements.txt
   # Menjadi:
   df = pd.read_csv('data/diabetes_012_health_indicators_BRFSS2015.csv')
   ```
-
-**5. (Opsional) Konfigurasi environment variable**
-```bash
-cp .env.example .env
-# Edit file .env sesuai kebutuhan
-```
 
 ---
 
