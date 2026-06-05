@@ -140,3 +140,6 @@ pip install -r requirements.txt
 | Fitur terpenting di model | `HighBP` (importance score 0.58) |
 
 ---
+
+## Link Data
+https://drive.google.com/drive/folders/1Sms4WUCdGYAXHShRsW0FdL_zp7nCAdgJ?usp=sharing
